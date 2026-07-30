@@ -1,0 +1,10 @@
+{
+  "test_auc_roc": 0.8054,
+  "test_f1": 0.3361,
+  "test_recall": 0.4472,
+  "test_precision": 0.2692,
+  "best_threshold": 0.7,
+  "scale_pos_weight": 14.64,
+  "n_features": 33,
+  "cutoff_int": 20170228
+}
